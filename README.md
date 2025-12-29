@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there i am Hitansha  👋
 # 💫 About Me:
 ✨ About Me<br><br>🔭 I’m currently working on<br>Strengthening my Data Structures & Algorithms fundamentals<br>Building small projects to improve problem-solving and coding skills<br>Exploring backend development (Java)<br><br>🌱 I’m currently learning<br><br>Java backend development (Spring, REST APIs, databases)<br>Web development (HTML, CSS, JavaScript)<br>Machine Learning concepts and applying them through projects<br><br><br><br>
 
